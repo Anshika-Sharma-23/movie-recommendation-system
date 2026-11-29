@@ -30,6 +30,8 @@
 
 | T6 | Menu = 2, title = xyz | No movie found. | No movie found. | Pass |
 
+| T7 | Year = 1800 | Please enter a value between 1900 and 2026. | Please enter a value between 1900 and 2026. | Pass |
+
 | T7 | Menu = 1, Horror, Hindi, 9.5, 2020 | No movie matches your requirements. | ===== RECOMMENDED MOVIES =====
 No movie matches your requirements.
 ============================== | Pass |
