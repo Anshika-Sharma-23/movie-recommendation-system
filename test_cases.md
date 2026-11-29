@@ -2,7 +2,7 @@
 
 |---|---|---|---|---|
 
-| T1 | Action, Hindi, 6, 2018 | Jawan first, 102.00 | ===== RECOMMENDED MOVIES =====
+| T1 | Menu = 1, Action, Hindi, 6, 2018 | Jawan first, 102.00 | ===== RECOMMENDED MOVIES =====
 1. Shershaah | 2021 | Action | Hindi | Rating: 8.3
    Why: Kargil war hero
    Match Score: 98.30
@@ -29,3 +29,7 @@
 | T5 | Menu = 9 | Invalid choice. Please enter 1, 2, 3, 4 or 5. | Invalid choice. Please enter 1, 2, 3, 4 or 5. | Pass |
 
 | T6 | Menu = 2, title = xyz | No movie found. | No movie found. | Pass |
+
+| T7 | Menu = 1, Horror, Hindi, 9.5, 2020 | No movie matches your requirements. | ===== RECOMMENDED MOVIES =====
+No movie matches your requirements.
+============================== | Pass |
