@@ -119,8 +119,8 @@ def main():
         return
     while True:
         print("\n====== MOVIE RECOMMENDATION SYSTEM ======")
-        print("1. Get movie recommendations\n2. Search a movie\n3. View available genres\n4. Exit")
-        choice = input("Enter your choice (1-4): ").strip()
+        print("1. Get movie recommendations\n2. Search a movie\n3. View available genres\n4. Exit\n5. About")
+        choice = input("Enter your choice (1-5): ").strip()
         if choice == "1":
             get_recommendations(movies)
         elif choice == "2":
@@ -130,8 +130,10 @@ def main():
         elif choice == "4":
             print("Thank you for using the system.")
             break
+        elif choice == "5":
+            print("Movie Recommendation System - Python project, 2026CSAE100.")
         else:
-            print("Invalid choice. Please enter 1, 2, 3 or 4.")
+            print("Invalid choice. Please enter 1, 2, 3, 4 or 5.")
 
 
 if __name__ == "__main__":
