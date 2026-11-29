@@ -58,7 +58,7 @@ def read_number(prompt, low, high, kind=float):
         try:
             value = kind(text)
         except ValueError:
-            print("Please enter a valid number.")
+            print("Invalid input. Please type a number.")
             continue
         if value < low or value > high:
             print(f"Please enter a value between {low} and {high}.")
