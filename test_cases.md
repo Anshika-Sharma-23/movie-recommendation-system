@@ -1,8 +1,22 @@
-| No. | Input | Expected | Actual | Pass/Fail |
+| No. | Input | Expected Output | Actual Output | Pass/Fail |
 
 |---|---|---|---|---|
 
-| T1 | Menu = 1, Action, Hindi, 6, 2018 | Jawan first, 102.00 | ===== RECOMMENDED MOVIES =====
+| T1 | Menu = 1, Action, Hindi, 6, 2018 | 1. Shershaah | 2021 | Action | Hindi | Rating: 8.3
+   Why: Kargil war hero
+   Match Score: 98.30
+2. Kill | 2023 | Action | Hindi | Rating: 7.6
+   Why: Train commando fight
+   Match Score: 97.60
+3. Sonchiriya | 2019 | Action | Hindi | Rating: 7.5
+   Why: Chambal dacoits on the run
+   Match Score: 97.50
+4. Kesari | 2019 | Action | Hindi | Rating: 7.4
+   Why: Battle of Saragarhi
+   Match Score: 97.40
+5. Chhaava | 2025 | Action | Hindi | Rating: 7.3
+   Why: Maratha warrior king
+   Match Score: 97.30 | ===== RECOMMENDED MOVIES =====
 1. Shershaah | 2021 | Action | Hindi | Rating: 8.3
    Why: Kargil war hero
    Match Score: 98.30
