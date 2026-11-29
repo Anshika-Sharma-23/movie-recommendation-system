@@ -2,7 +2,7 @@
 import csv
 
 # Scoring weights (the transparent rule used for ranking)
-GENRE_POINTS, LANGUAGE_POINTS, RATING_POINTS, YEAR_POINTS = 50, 25, 15, 5
+GENRE_POINTS, LANGUAGE_POINTS, RATING_POINTS, YEAR_POINTS = 40, 30, 15, 5
 
 
 class Movie:
